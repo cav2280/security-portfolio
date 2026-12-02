@@ -1,5 +1,5 @@
 # 제출문 초안
-결과물 URL: https://cav2280.github.io/security-portfolio/ (새 버전 배포 확인 필요)
+결과물 URL: https://cav2280.github.io/security-portfolio/
 소스 URL: 새 커밋의 전체 해시 포함 URL 입력
 
 대상과 목적: 정보보안 기업 채용 담당자에게 보안 실습, 데이터 분석 및 현장 문제 해결 역량을 전달한다.
